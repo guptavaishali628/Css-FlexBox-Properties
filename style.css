@@ -1,0 +1,84 @@
+body{
+    text-align: center;
+}
+
+div{
+    height: 100px;
+    /*width: 150px;*/
+    width: 200px;
+    display: inline-block;
+    border: 2px solid black;
+}
+
+#container{
+    width: 700px;
+    /*height: 600px;*/
+    height: 300px;
+/*---------display:flex-----------------*/ 
+    display: flex;
+
+/*----------DirectionProperties--->flex-direction(row(bydefault)/row-reverse/column/column-reverse)--*/
+/* flex-direction: row; /*main-axis=row, direction of element(left to right)*/
+/* flex-direction: row-reverse; /*main-axis=row, direction of element(right to left)*/
+/* flex-direction: column; /*main-axis=column, direction(top to bottom)*/
+/* flex-direction: column-reverse; /*main-axis=column, direction(bottom to top)*/
+   flex-direction: row;
+
+   /*------justify-content(start(bydefault)/end/center/space-evenly)-----*/
+/* justify-content: start; /*align all contents in the start*/
+/* justify-content: end; /*align all contents in the center*/
+/* justify-content: center; /*align all contents in the center*/
+/* justify-content: space-around;/*space between box or elements is double amount of space between boundary*/
+/* justify-content: space-between; /*space between elemnts or box not from the boundary*/
+/* justify-content: space-evenly;  /*same amount of space between elements as well as from boundary*/
+   justify-content: center;
+
+/*----------flex-wrap:(nowrap/wrap/wrap-reverse)-----------------*/
+   /*flex-wrap: wrap;*/ 
+   
+/*---------align-items:(center/start/end)------------------------*/
+   /* align-items: center;  /*theygenerate space between item also after wrapping*/
+   align-items: flex-start;
+
+/*---------align-content:(center/end/start)------------------------*/
+   /*align-content: center;  /*they do not generate space between boxes thats why we use it instead align-items*/
+   /*align-content: end;
+   align-content: start */  
+
+/*---------flex-grow:*/   
+
+}
+
+#box1{
+    background-color: aqua;
+    height: 75px;
+}
+
+#box2{
+    background-color: pink;
+    height: 200px;
+/*----------align-self:(end/start/center)-->for individual element it have more priority*/
+   /* align-self: flex-end */  
+   
+/*--------------flex-shrink(hum chahte hai box 2 double shrink kre sare box k xomparison main)------------*/   
+  /*flex-shrink: 0; /* take full width + width of border means it take "width=204"*/
+  /*flex-shrink: 2; /*double shrink*/
+
+/*------------flex-grow-------------------------*/
+  flex-grow: 1; /*(only box 2 ka size increase hoga)*/
+   
+}
+
+#box3{
+    background-color: rgb(137, 137, 203);
+    /*align-self: center;*/
+}
+
+#box4{
+    background-color: aquamarine;
+}
+
+#box5{
+    background-color: blueviolet;
+    /*align-self: flex-end;*/
+}
